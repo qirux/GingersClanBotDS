@@ -1,4 +1,4 @@
 asyncio
 aiohttp
 discord
-discord-bot-py
+discord.py
